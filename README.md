@@ -6,6 +6,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vy251/Leetcode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0045-jump-game-ii](https://github.com/vy251/Leetcode_DSA/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/vy251/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/vy251/Leetcode_DSA/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/vy251/Leetcode_DSA/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/vy251/Leetcode_DSA/tree/master/0075-sort-colors) |
@@ -122,6 +123,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/vy251/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/vy251/Leetcode_DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/vy251/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vy251/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
@@ -429,4 +431,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vy251/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Backtracking
+|  |
+| ------- |
+| [0047-permutations-ii](https://github.com/vy251/Leetcode_DSA/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
