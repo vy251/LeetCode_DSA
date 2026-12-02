@@ -1,22 +1,20 @@
 class Solution {
 public:
-    void allcomb(vector<int>& nums, vector<vector<int>>& ans, int idx) {
+    void allcomb(vector<int>& nums, int idx, set<vector<int>>& s) {
         if(idx == nums.size()) {
-            ans.push_back(nums);
+            s.insert(nums);
             return;
         }
-        unordered_set<int> s;
         for(int i = idx; i < nums.size(); i++) {
-            if(s.count(nums[i])) continue;
-            s.insert(nums[i]);
             swap(nums[idx], nums[i]);
-            allcomb(nums, ans, idx + 1);
+            allcomb(nums, idx + 1, s);
             swap(nums[idx], nums[i]);
         }
     }
     vector<vector<int>> permuteUnique(vector<int>& nums) {
-        vector<vector<int>> ans;
-        allcomb(nums, ans, 0);
+        set<vector<int>> s;
+        allcomb(nums, 0, s);
+        vector<vector<int>> ans(s.begin(), s.end());
         return ans;
     }
 };
