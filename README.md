@@ -235,6 +235,7 @@
 | [0692-top-k-frequent-words](https://github.com/vy251/Leetcode_DSA/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/vy251/Leetcode_DSA/tree/master/0767-reorganize-string) |
 | [1143-longest-common-subsequence](https://github.com/vy251/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
+| [1544-make-the-string-great](https://github.com/vy251/Leetcode_DSA/tree/master/1544-make-the-string-great) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vy251/Leetcode_DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vy251/Leetcode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/vy251/Leetcode_DSA/tree/master/2409-count-days-spent-together) |
@@ -444,5 +445,6 @@
 ## Stack
 |  |
 | ------- |
+| [1544-make-the-string-great](https://github.com/vy251/Leetcode_DSA/tree/master/1544-make-the-string-great) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vy251/Leetcode_DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
