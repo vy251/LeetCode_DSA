@@ -175,6 +175,7 @@
 | [0062-unique-paths](https://github.com/vy251/Leetcode_DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vy251/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/vy251/Leetcode_DSA/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vy251/Leetcode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/vy251/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/vy251/Leetcode_DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -330,6 +331,7 @@
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
 | [0778-swim-in-rising-water](https://github.com/vy251/Leetcode_DSA/tree/master/0778-swim-in-rising-water) |
 ## Dynamic Programming
 |  |
@@ -467,4 +469,20 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vy251/Leetcode_DSA/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
