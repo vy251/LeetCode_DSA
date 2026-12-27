@@ -49,6 +49,7 @@
 | [1672-richest-customer-wealth](https://github.com/vy251/Leetcode_DSA/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vy251/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vy251/Leetcode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/vy251/Leetcode_DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vy251/Leetcode_DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2256-minimum-average-difference](https://github.com/vy251/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vy251/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -476,6 +477,7 @@
 |  |
 | ------- |
 | [1544-make-the-string-great](https://github.com/vy251/Leetcode_DSA/tree/master/1544-make-the-string-great) |
+| [2104-sum-of-subarray-ranges](https://github.com/vy251/Leetcode_DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vy251/Leetcode_DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String Matching
 |  |
@@ -497,4 +499,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/vy251/Leetcode_DSA/tree/master/0292-nim-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vy251/Leetcode_DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
