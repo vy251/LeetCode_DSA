@@ -48,6 +48,7 @@
 | [1631-path-with-minimum-effort](https://github.com/vy251/Leetcode_DSA/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/vy251/Leetcode_DSA/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vy251/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/vy251/Leetcode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vy251/Leetcode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/vy251/Leetcode_DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vy251/Leetcode_DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -81,6 +82,7 @@
 | [0802-find-eventual-safe-states](https://github.com/vy251/Leetcode_DSA/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/vy251/Leetcode_DSA/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/vy251/Leetcode_DSA/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/vy251/Leetcode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
@@ -92,6 +94,7 @@
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vy251/Leetcode_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/vy251/Leetcode_DSA/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/vy251/Leetcode_DSA/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/vy251/Leetcode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Two Pointers
 |  |
 | ------- |
@@ -247,6 +250,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/vy251/Leetcode_DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/vy251/Leetcode_DSA/tree/master/0802-find-eventual-safe-states) |
 | [1631-path-with-minimum-effort](https://github.com/vy251/Leetcode_DSA/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/vy251/Leetcode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## String
 |  |
 | ------- |
