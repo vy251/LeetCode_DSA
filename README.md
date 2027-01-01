@@ -109,6 +109,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vy251/Leetcode_DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/vy251/Leetcode_DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/vy251/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vy251/Leetcode_DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/vy251/Leetcode_DSA/tree/master/0658-find-k-closest-elements) |
@@ -512,4 +513,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/vy251/Leetcode_DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vy251/Leetcode_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
